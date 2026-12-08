@@ -1,0 +1,6 @@
+jupyterlab
+matplotlib
+numpy<2
+openpyxl
+pandas>=2,<3
+seaborn
